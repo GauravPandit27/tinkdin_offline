@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+\[PUB\] India_runs_data_and_ai_challenge/
+\[PUB\] India_runs_data_and_ai_challenge.zip
+frontend/node_modules/
+frontend/dist/
+submission.csv
