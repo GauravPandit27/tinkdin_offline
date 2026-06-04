@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0039754,1,0.9031,Senior Applied Scientist with 16.2 yrs exp; strong GitHub; response rate 0.81; 20 relevant skills.
+CAND_0018499,2,0.8926,Senior Machine Learning Engineer with 7.2 yrs exp; strong GitHub; response rate 0.61; 17 relevant skills.
+CAND_0016163,3,0.8855,Applied ML Engineer with 6.7 yrs exp; strong GitHub; response rate 0.72; 17 relevant skills.
+CAND_0071974,4,0.8847,Senior AI Engineer with 7.8 yrs exp; strong GitHub; response rate 0.76; 19 relevant skills.
+CAND_0017960,5,0.8819,Recommendation Systems Engineer with 7.7 yrs exp; strong GitHub; response rate 0.72; 14 relevant skills.
+CAND_0076163,6,0.8809,NLP Engineer with 6.9 yrs exp; strong GitHub; response rate 0.84; 17 relevant skills.
+CAND_0098846,7,0.8764,AI Engineer with 7.6 yrs exp; strong GitHub; response rate 0.62; 18 relevant skills.
+CAND_0002025,8,0.8736,Senior AI Engineer with 5.9 yrs exp; strong GitHub; response rate 0.80; 20 relevant skills.
+CAND_0091534,9,0.8735,AI Engineer with 16.6 yrs exp; strong GitHub; response rate 0.84; 10 relevant skills.
+CAND_0061265,10,0.8721,Recommendation Systems Engineer with 6.6 yrs exp; strong GitHub; response rate 0.94; 16 relevant skills.
+CAND_0093331,11,0.8664,NLP Engineer with 16.1 yrs exp; strong GitHub; response rate 0.41; 12 relevant skills.
+CAND_0046064,12,0.8659,Senior NLP Engineer with 8.9 yrs exp; strong GitHub; response rate 0.78; 16 relevant skills.
+CAND_0039383,13,0.8648,Applied ML Engineer with 7.1 yrs exp; strong GitHub; response rate 0.61; 16 relevant skills.
+CAND_0088025,14,0.8645,Staff Machine Learning Engineer with 8.6 yrs exp; strong GitHub; response rate 0.83; 19 relevant skills.
+CAND_0055992,15,0.8637,AI Engineer with 16.9 yrs exp; strong GitHub; response rate 0.72; 16 relevant skills.
+CAND_0028793,16,0.8631,Search Engineer with 7.2 yrs exp; strong GitHub; response rate 0.57; 15 relevant skills.
+CAND_0018722,17,0.8630,Recommendation Systems Engineer with 6.6 yrs exp; strong GitHub; response rate 0.79; 14 relevant skills.
+CAND_0011687,18,0.8625,Senior NLP Engineer with 7.8 yrs exp; strong GitHub; response rate 0.89; 13 relevant skills.
+CAND_0009054,19,0.8609,Mobile Developer with 9.6 yrs exp; strong GitHub; response rate 0.57; 16 relevant skills.
+CAND_0076482,20,0.8596,ML Engineer with 6.6 yrs exp; strong GitHub; response rate 0.86; 16 relevant skills.
+CAND_0087313,21,0.8594,Cloud Engineer with 9.3 yrs exp; strong GitHub; response rate 0.79; 12 relevant skills.
+CAND_0024004,22,0.8565,Senior Software Engineer with 7.9 yrs exp; strong GitHub; response rate 0.76; 14 relevant skills.
+CAND_0074735,23,0.8553,Applied ML Engineer with 5.5 yrs exp; strong GitHub; response rate 0.77; 20 relevant skills.
+CAND_0059017,24,0.8532,AI Research Engineer with 6.8 yrs exp; strong GitHub; response rate 0.75; 14 relevant skills.
+CAND_0010603,25,0.8506,ML Engineer with 5.3 yrs exp; strong GitHub; response rate 0.94; 15 relevant skills.
+CAND_0052682,26,0.8502,NLP Engineer with 6.6 yrs exp; strong GitHub; response rate 0.88; 15 relevant skills.
+CAND_0099947,27,0.8501,Software Engineer with 7.8 yrs exp; strong GitHub; response rate 0.80; 15 relevant skills.
+CAND_0002458,28,0.8481,Java Developer with 8.4 yrs exp; strong GitHub; response rate 0.69; 15 relevant skills.
+CAND_0011125,29,0.8473,Junior ML Engineer with 6.6 yrs exp; strong GitHub; response rate 0.58; 15 relevant skills.
+CAND_0033911,30,0.8468,Data Scientist with 6.9 yrs exp; strong GitHub; response rate 0.76; 12 relevant skills.
+CAND_0002612,31,0.8461,Software Engineer with 6.9 yrs exp; strong GitHub; response rate 0.74; 14 relevant skills.
+CAND_0013536,32,0.8448,Applied ML Engineer with 14.1 yrs exp; strong GitHub; response rate 0.87; 18 relevant skills.
+CAND_0078042,33,0.8446,Applied ML Engineer with 4.7 yrs exp; strong GitHub; response rate 0.91; 14 relevant skills.
+CAND_0051615,34,0.8445,Search Engineer with 4.6 yrs exp; strong GitHub; response rate 0.88; 15 relevant skills.
+CAND_0094165,35,0.8443,AI Research Engineer with 5.8 yrs exp; strong GitHub; response rate 0.78; 12 relevant skills.
+CAND_0042936,36,0.8435,Full Stack Developer with 9.6 yrs exp; strong GitHub; response rate 0.67; 15 relevant skills.
+CAND_0054100,37,0.8430,Junior ML Engineer with 6.0 yrs exp; strong GitHub; response rate 0.79; 18 relevant skills.
+CAND_0066999,38,0.8430,Recommendation Systems Engineer with 5.9 yrs exp; strong GitHub; response rate 0.63; 15 relevant skills.
+CAND_0049808,39,0.8429,Data Analyst with 7.2 yrs exp; strong GitHub; response rate 0.64; 13 relevant skills.
+CAND_0088354,40,0.8429,Junior ML Engineer with 6.5 yrs exp; strong GitHub; response rate 0.80; 14 relevant skills.
+CAND_0095619,41,0.8420,NLP Engineer with 15.6 yrs exp; response rate 0.90; 17 relevant skills.
+CAND_0059295,42,0.8419,Marketing Manager with 12.3 yrs exp; response rate 0.70; 15 relevant skills.
+CAND_0041669,43,0.8413,Recommendation Systems Engineer with 8.0 yrs exp; strong GitHub; response rate 0.77; 20 relevant skills.
+CAND_0007009,44,0.8412,Recommendation Systems Engineer with 7.9 yrs exp; strong GitHub; response rate 0.62; 18 relevant skills.
+CAND_0097365,45,0.8411,Software Engineer with 9.5 yrs exp; strong GitHub; response rate 0.82; 12 relevant skills.
+CAND_0050876,46,0.8410,Applied ML Engineer with 6.0 yrs exp; strong GitHub; response rate 0.67; 18 relevant skills.
+CAND_0052328,47,0.8409,Recommendation Systems Engineer with 6.5 yrs exp; strong GitHub; response rate 0.79; 16 relevant skills.
+CAND_0036474,48,0.8402,Analytics Engineer with 6.6 yrs exp; strong GitHub; response rate 0.74; 12 relevant skills.
+CAND_0054546,49,0.8402,AI Research Engineer with 4.9 yrs exp; strong GitHub; response rate 0.92; 16 relevant skills.
+CAND_0014440,50,0.8398,Recommendation Systems Engineer with 6.4 yrs exp; strong GitHub; response rate 0.64; 12 relevant skills.
+CAND_0084765,51,0.8394,QA Engineer with 10.0 yrs exp; response rate 0.66; 16 relevant skills.
+CAND_0093138,52,0.8390,.NET Developer with 9.8 yrs exp; strong GitHub; response rate 0.72; 12 relevant skills.
+CAND_0066945,53,0.8386,HR Manager with 11.5 yrs exp; response rate 0.77; 19 relevant skills.
+CAND_0078579,54,0.8386,Data Scientist with 4.7 yrs exp; strong GitHub; response rate 0.82; 15 relevant skills.
+CAND_0024990,55,0.8385,Junior ML Engineer with 5.2 yrs exp; strong GitHub; response rate 0.83; 20 relevant skills.
+CAND_0083852,56,0.8381,Data Scientist with 6.0 yrs exp; strong GitHub; response rate 0.85; 19 relevant skills.
+CAND_0085326,57,0.8376,Mobile Developer with 9.4 yrs exp; strong GitHub; response rate 0.75; 13 relevant skills.
+CAND_0079387,58,0.8374,AI Engineer with 6.9 yrs exp; strong GitHub; response rate 0.81; 20 relevant skills.
+CAND_0091496,59,0.8374,QA Engineer with 9.7 yrs exp; strong GitHub; response rate 0.57; 16 relevant skills.
+CAND_0092836,60,0.8371,Cloud Engineer with 9.9 yrs exp; response rate 0.71; 14 relevant skills.
+CAND_0055236,61,0.8363,Sales Executive with 9.9 yrs exp; response rate 0.59; 15 relevant skills.
+CAND_0082086,62,0.8361,Senior Software Engineer (ML) with 6.0 yrs exp; strong GitHub; response rate 0.85; 14 relevant skills.
+CAND_0011107,63,0.8359,Operations Manager with 10.6 yrs exp; response rate 0.58; 17 relevant skills.
+CAND_0098217,64,0.8358,ML Engineer with 6.4 yrs exp; strong GitHub; response rate 0.84; 12 relevant skills.
+CAND_0077337,65,0.8356,Staff Machine Learning Engineer with 7.0 yrs exp; strong GitHub; response rate 0.95; 20 relevant skills.
+CAND_0049978,66,0.8349,Senior Software Engineer (ML) with 6.6 yrs exp; strong GitHub; response rate 0.71; 16 relevant skills.
+CAND_0080556,67,0.8346,Analytics Engineer with 7.6 yrs exp; strong GitHub; response rate 0.55; 14 relevant skills.
+CAND_0067366,68,0.8344,Java Developer with 9.0 yrs exp; strong GitHub; response rate 0.67; 15 relevant skills.
+CAND_0009234,69,0.8342,HR Manager with 10.0 yrs exp; response rate 0.62; 20 relevant skills.
+CAND_0081852,70,0.8340,Senior Data Scientist with 5.9 yrs exp; strong GitHub; response rate 0.44; 14 relevant skills.
+CAND_0047721,71,0.8338,Senior Data Scientist with 7.0 yrs exp; strong GitHub; response rate 0.49; 17 relevant skills.
+CAND_0087134,72,0.8337,Senior Data Engineer with 7.8 yrs exp; strong GitHub; response rate 0.68; 17 relevant skills.
+CAND_0025293,73,0.8332,Data Scientist with 6.4 yrs exp; strong GitHub; response rate 0.79; 13 relevant skills.
+CAND_0026540,74,0.8324,Full Stack Developer with 9.0 yrs exp; strong GitHub; response rate 0.54; 15 relevant skills.
+CAND_0054937,75,0.8323,Software Engineer with 7.3 yrs exp; strong GitHub; response rate 0.74; 11 relevant skills.
+CAND_0043676,76,0.8322,Senior Software Engineer (ML) with 6.1 yrs exp; strong GitHub; response rate 0.65; 16 relevant skills.
+CAND_0043304,77,0.8321,Junior ML Engineer with 6.5 yrs exp; strong GitHub; response rate 0.75; 15 relevant skills.
+CAND_0099806,78,0.8319,AI Engineer with 4.6 yrs exp; strong GitHub; response rate 0.76; 18 relevant skills.
+CAND_0006732,79,0.8318,Marketing Manager with 13.9 yrs exp; response rate 0.62; 16 relevant skills.
+CAND_0024147,80,0.8318,ML Engineer with 5.9 yrs exp; strong GitHub; response rate 0.84; 14 relevant skills.
+CAND_0000859,81,0.8316,Senior Software Engineer with 5.9 yrs exp; strong GitHub; response rate 0.77; 12 relevant skills.
+CAND_0046353,82,0.8313,ML Engineer with 6.4 yrs exp; strong GitHub; response rate 0.73; 14 relevant skills.
+CAND_0055951,83,0.8310,Analytics Engineer with 7.2 yrs exp; strong GitHub; response rate 0.78; 16 relevant skills.
+CAND_0061257,84,0.8309,Staff Machine Learning Engineer with 8.0 yrs exp; response rate 0.87; 16 relevant skills.
+CAND_0026942,85,0.8308,Junior ML Engineer with 6.0 yrs exp; strong GitHub; response rate 0.84; 18 relevant skills.
+CAND_0076959,86,0.8308,Software Engineer with 7.6 yrs exp; strong GitHub; response rate 0.68; 12 relevant skills.
+CAND_0053776,87,0.8303,Frontend Engineer with 9.7 yrs exp; strong GitHub; response rate 0.42; 16 relevant skills.
+CAND_0033659,88,0.8299,QA Engineer with 9.4 yrs exp; response rate 0.78; 15 relevant skills.
+CAND_0072598,89,0.8299,Mobile Developer with 9.2 yrs exp; strong GitHub; response rate 0.68; 14 relevant skills.
+CAND_0098164,90,0.8298,DevOps Engineer with 9.5 yrs exp; strong GitHub; response rate 0.68; 14 relevant skills.
+CAND_0002344,91,0.8293,Senior Software Engineer (ML) with 4.7 yrs exp; strong GitHub; response rate 0.83; 18 relevant skills.
+CAND_0024511,92,0.8291,Cloud Engineer with 9.1 yrs exp; strong GitHub; response rate 0.82; 14 relevant skills.
+CAND_0035879,93,0.8291,AI Research Engineer with 4.5 yrs exp; strong GitHub; response rate 0.82; 16 relevant skills.
+CAND_0072450,94,0.8290,Software Engineer with 8.7 yrs exp; strong GitHub; response rate 0.84; 15 relevant skills.
+CAND_0090201,95,0.8287,Data Analyst with 8.0 yrs exp; strong GitHub; response rate 0.72; 16 relevant skills.
+CAND_0089615,96,0.8284,Data Analyst with 7.8 yrs exp; strong GitHub; response rate 0.45; 17 relevant skills.
+CAND_0061339,97,0.8282,Search Engineer with 4.2 yrs exp; strong GitHub; response rate 0.90; 14 relevant skills.
+CAND_0035909,98,0.8280,QA Engineer with 9.5 yrs exp; strong GitHub; response rate 0.47; 17 relevant skills.
+CAND_0066628,99,0.8279,HR Manager with 10.4 yrs exp; response rate 0.77; 23 relevant skills.
+CAND_0066909,100,0.8274,Accountant with 12.1 yrs exp; response rate 0.64; 23 relevant skills.
